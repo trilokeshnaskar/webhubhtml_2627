@@ -52,6 +52,9 @@ section {
    padding-bottom:calc(var(--max-spacing) *2) ;
   color: var(--text-color);
 }
+.dark_text {
+  color: var(--dark-background-color);
+}
 .orange_text {
   color: var(--orange-color);
 }
@@ -67,7 +70,9 @@ section {
 .bg-green{
     background-color: var(--green-color);
 }
-
+.txt_red{
+    color: var(--red-color)!important;
+}
 
 
 #section_whoweare{
@@ -504,8 +509,12 @@ footer{
     }
 }
 #section_services{
+    &.dark{
+        background: var(--dark-background-color);
+        color: var(--white-color);
+    }
     .card{
-        text-align: center;
+        /* text-align: center; */
         border-radius: 32px;
         overflow: hidden;
         h3{
@@ -554,7 +563,7 @@ footer{
             min-width: 320px;
              /* max-width: 300px; */
             text-align: center;
-           
+           transform: skewX(-20deg);
             display: flex;
             flex-direction: column;
              align-items:center;
@@ -564,4 +573,67 @@ footer{
             }
         }
     }
+}
+
+
+
+
+
+
+.pro_corner_box_holder_service_sub{
+        /* display: flex;
+        flex-direction: row;
+        gap:calc(var(--base-spacing) * 3);; */
+        .items{
+            background-color:var(--red-color);
+            color: var(--white-color);
+            border: 1px das var(--background-color);
+            padding: 20px;
+            height: 400px;
+            min-width: 320px;
+            /* transform: skewX(-20deg); */
+            text-align: center;
+            margin-bottom:calc( var(--base-spacing) *2) ;
+            display: flex;
+            flex-direction: column;
+             align-items:center;
+    justify-content:center;
+            h4{
+                margin-bottom: var(--base-spacing);
+            }
+        }
+    }
+
+    #section_box3{
+    padding-bottom: 0;
+    h2{
+        color: var(--primary-blue);
+        font-size: 24px;
+        margin-bottom: calc( var(--base-spacing) /2) ;
+    }
+    svg{        margin:0 auto;
+        display: block;
+        width:100%;
+        max-width:420px;
+        height:500px;
+        rect{
+            width: 100%;
+            max-width:320px;
+            height:100%;
+        }
+        image{
+            width: 100%;
+        }
+    }
+}
+.full_svg_res{
+     width:100%;
+    height:auto;
+    display:block;
+}
+.justify_content{
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--base-spacing)*1);
+    justify-content: center;
 }
