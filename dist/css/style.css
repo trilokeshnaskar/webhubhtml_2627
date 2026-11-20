@@ -922,6 +922,14 @@ overflow: hidden;
         }
     }
 }
+#hero {
+    .title_group{
+                margin-top: 140px;        padding: 0 0 0 37px;
+    }
+    .hero_content {
 
+        text-align: center;
+    }
+}
 
 }
