@@ -523,8 +523,65 @@ header{
 
 
 footer{
-    background: var(--dark-background-color);
+    border-top: 5px solid var(--red-color);
+    padding-top: calc(var(--base-spacing)*4);
+    background: var(--primary-blue);
     color: var(--white-color);
+    h2{
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: calc(var(--base-spacing)*2);
+        color: var(--red-color);
+    }
+    .footer-nav{
+        display: flex;
+        flex-wrap: wrap;
+        gap: calc(var(--base-spacing));
+        li{
+             flex: 0 0 calc(50% - 10px);
+              display: flex;
+            justify-content: start;
+            gap: 8px;
+            align-items: center;
+             &::before{
+        content: "";
+        width:30px;
+        height:30px;
+      z-index: 0;
+      /* margin-right: var(--base-spacing); */
+       background: url(../../img/arrow.svg) center center no-repeat;
+        background-size: cover;
+        overflow: hidden;
+      }
+        }
+        a{
+            color: var(--white-color);
+            text-decoration: none;
+        }
+    }
+    .footer_address_info{
+        background-color: var(--red-color);
+        padding:calc(var(--base-spacing)*2);
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: calc(var(--base-spacing));
+        border-radius: 20px;
+        >div{
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+          a{
+            color: var(--white-color);
+            text-decoration: none;
+        }
+    }
+    .copyr{
+        margin-top: calc(var(--base-spacing)*2);
+        background: var(--dark-background-color);
+        padding: calc(var(--base-spacing));
+    }
 }
 
 
