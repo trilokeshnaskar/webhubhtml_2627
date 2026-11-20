@@ -51,32 +51,49 @@ small{
 .text_yellow{
     color: var(--yellow-color);
 }
-section {
-  padding-top:calc(var(--max-spacing) *2) ;
-   padding-bottom:calc(var(--max-spacing) *2) ;
-  color: var(--text-color);
-}
-.dark_text {
-  color: var(--dark-background-color);
-}
-.orange_text {
-  color: var(--orange-color);
-}
 .bg-yellow{
     background-color: var(--yellow-color);
 }
-.bg-red{
-    background-color: var(--red-color);
-}
-.bg-orange{
-    background-color: var(--orange-color);
+.yellow_border{
+    border-color:var(--yellow-color) ;
 }
 .bg-green{
     background-color: var(--green-color);
 }
+.text_yellow{
+    color: var(--green-color);
+}
+.green_border{
+    border-color:var(--green-color) ;
+}
+.bg-red{
+    background-color: var(--red-color);
+}
 .txt_red{
     color: var(--red-color)!important;
 }
+.red_border{
+    border-color:var(--red-color) ;
+}
+.bg-orange{
+    background-color: var(--orange-color);
+}
+.text_orange{
+    color: var(--orange-color);
+}
+.orange_border{
+    border-color:var(--orange-color) ;
+}
+section {
+  padding-top:calc(var(--max-spacing) *2) ;
+   padding-bottom:calc(var(--max-spacing) *2) ;
+  color: var(--text-color);
+  position: relative;
+}
+.dark_text {
+  color: var(--dark-background-color);
+}
+
 
 
 #section_whoweare{
@@ -167,7 +184,7 @@ section {
 #section_whyus{
     background-color:var(--dark-background-color);
     position: relative;
-    overflow: hidden;
+    /* overflow: hidden; */
     padding:100px 0;
     &::after{
         content: " ";
@@ -356,7 +373,7 @@ section {
 }
 #section_darkbox{
     padding: 100px 0;
-    overflow: hidden;
+    /* overflow: hidden; */
     background-color: var(--dark-background-color);
     color: var(--white-color);
     .big_text{
@@ -932,4 +949,43 @@ overflow: hidden;
     }
 }
 
+}
+
+
+
+.req_box{
+    &.relative_box{
+        position: relative;
+        left: 0;
+    }
+    position: absolute;
+    z-index: 1;
+    bottom: -70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-width: 2px;
+    border-style: dashed;
+    background: var(--background-color);
+    color: var(--dark-background-color);
+    border-radius: 200px;
+    margin: 0 auto;
+    padding: calc(var(--base-spacing) *1) calc(var(--base-spacing) *1) calc(var(--base-spacing) *1) calc(var(--base-spacing) *4);
+    gap:20px;
+    width: 60%;
+    max-width: 900px;
+    left: calc(50% - 450px);
+    h4{margin-bottom: 8px;}
+    p{margin-bottom: 0;color: var(--dark-background-color)!important;}
+    .req_box_btn{
+        display: block;
+       max-width: 450px;
+        height: 120px;
+        border-radius: 100px;
+        svg{
+            margin-left:40px;
+            width:80px;
+            height: 80px;
+        }
+    }
 }
