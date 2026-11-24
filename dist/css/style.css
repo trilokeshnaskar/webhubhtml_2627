@@ -46,7 +46,7 @@ h6{
     font-weight: 600;
 }
 small{
-  font-size: 0.8rem;
+  font-size: 0.75rem;
 }
 .text_yellow{
     color: var(--yellow-color);
@@ -93,7 +93,9 @@ section {
 .dark_text {
   color: var(--dark-background-color);
 }
-
+.card{
+    margin-bottom: var(--base-spacing);
+}
 
 
 #section_whoweare{
@@ -127,7 +129,7 @@ section {
             background: transparent;
         .card-body{
             h3{
-                font-size: 1.2rem;
+                font-size: 1.5rem;
             }
             h4{
                 font-size: 1rem;
@@ -165,6 +167,12 @@ section {
 
 
 #section_faq{
+    h4{
+                font-weight: 600;
+                text-transform: uppercase;
+                color: var(--primary-blue);
+                margin-bottom: calc(var(--base-spacing) /2) ;
+            }
     .accordion{
         summary{
             background-color:var(--dark-background-color);
@@ -223,7 +231,7 @@ section {
                 font-weight: 400;
                 text-transform: uppercase;
                 color: var(--yellow-color);
-                font-size:1.4rem;
+                font-size:1.5rem;
             }
             img{
                 width: 60px;
@@ -304,12 +312,12 @@ section {
         border:2px dashed #fff;
     }
     h3{
-        font-size:clamp(14px, 3vw, 18px);
+        font-size: clamp(0.75rem, 3vw, 1.25rem);
         font-weight:600;
         padding-bottom:var(--base-spacing);
     }
     p{
-        font-size:clamp(12px, 2vw, 16px);
+        font-size: clamp(0.75rem, 2vw, 1rem);
         font-weight:400;
     }
 }
@@ -332,7 +340,7 @@ section {
 
     .box-front,
     .box-back{
-        border-radius:12px;
+        /* border-radius:12px; */
         padding:16px;
     }
 }
@@ -377,7 +385,7 @@ section {
     background-color: var(--dark-background-color);
     color: var(--white-color);
     .big_text{
-        font-size: 56px;
+        font-size:clamp(2rem, 5vw, 3rem ) ;
         font-weight: 100;
         font-family: var(--primary-head-font);
     }
@@ -451,7 +459,7 @@ section {
     padding: calc(var(--base-spacing) );
     h1{
          font-family: var(--primary-head-font);
-        font-size:clamp(60px, 5vw,  88px) ;
+        font-size: clamp(3rem, 5vw, 3.75rem);
 font-weight: 100;
     }
 }
@@ -475,7 +483,7 @@ font-weight: 100;
         margin-top: 94px;
         li{
             font-family: var(--primary-head-font);
-            font-size: 42px;
+            font-size: 2.5rem;
             text-transform: uppercase;
             a{
                  color: var(--white-color);
@@ -485,18 +493,19 @@ font-weight: 100;
     }
     .bolder_text{
         font-family: var(--extrabold-font);
-        font-size: clamp(62px, 5vh, 88px) ;
+        /* font-size: clamp(62px, 5vh, 88px) ; */
+        font-size: clamp(3rem, 5vw, 3.75rem);
     }
     .boldersubl_text{
         font-family: var(--primary-head-font);
-        font-size: 36px;
+        font-size: 2.25rem;
         line-height: 38px;
         font-weight: 400;
         
     }
     .boldersubr_text{
         font-family: var(--primary-head-font);
-        font-size: 24px;
+        font-size: 1.5rem;
         font-weight:400;
         
     }
@@ -524,7 +533,7 @@ header{
             small{
                  color:var(--light-blue);
                  display: block;
-                 font-size: 14px;
+                 font-size: 0.75rem;
             }
             a{
                 padding: 0;
@@ -624,6 +633,7 @@ footer{
 
 
 #hero_service{
+    padding-bottom: 0;
      .hero_content{
         display: flex;
     justify-content: center;
@@ -644,8 +654,8 @@ footer{
         border-radius: 32px;
         overflow: hidden;
         h3{
-            font-size: 18px;
-            padding: var(--base-spacing);
+            font-size: 1.25rem;
+            padding: var(--base-spacing) 0;
             color: var(--white-color);
             }
     }
@@ -669,7 +679,7 @@ footer{
 
 #section_lightbox{
     .big_text{
-        font-size: 56px;
+         font-size:clamp(2rem, 5vw, 3rem ) ;
         font-weight: 100;
         font-family: var(--primary-head-font);
     }
@@ -729,7 +739,7 @@ footer{
     padding-bottom: 0;
     h2{
         color: var(--primary-blue);
-        font-size: 24px;
+        font-size: 1.5rem;
         margin-bottom: calc( var(--base-spacing) /2) ;
     }
     svg{        margin:0 auto;
@@ -904,6 +914,14 @@ overflow: hidden;
 
 
     @media(max-width:480px){
+
+section {
+  padding-top:calc(var(--max-spacing) *1) ;
+   padding-bottom:calc(var(--max-spacing) *1) ;
+}
+
+
+
       .margin_push_left{
     margin-right: auto!important;
 }
