@@ -645,10 +645,36 @@ footer{
     }
 }
 #section_services{
-    &.dark{
+   .card{
+        /* text-align: center; */
+        border-radius: 32px;
+        overflow: hidden;
+        h3{
+            font-size: 1.25rem;
+            padding: var(--base-spacing) 0;
+            color: var(--white-color);
+            }
+    }
+
+    svg{
+        margin:0 auto;
+        display: block;
+        width:100%;
+        max-width:420px;
+        height:500px;
+        rect{
+            width: 100%;
+            max-width:320px;
+            height:100%;
+        }
+        image{
+            width: 100%;
+        }
+    }
+}
+#section_services_dark{
         background: var(--dark-background-color);
         color: var(--white-color);
-    }
     .card{
         /* text-align: center; */
         border-radius: 32px;
