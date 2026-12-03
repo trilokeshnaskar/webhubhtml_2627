@@ -395,7 +395,15 @@ section {
         }
     }
 }
-
+.max-width{
+    .box{
+        .box-front{
+            svg{
+                min-width: 320px;
+            }
+        }
+    }
+}
 .box {
     width: 100%;
     max-width: 420px;
