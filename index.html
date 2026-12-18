@@ -31,7 +31,31 @@
                         <a class="navbar-brand" href="#" aria-label="Webhub home"><img src="img/logo.webp"
                                 alt="Webhub logo"> </a>
                         <ul class="navbar-nav mb-2 md:mb-0">
-                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Services</a>
+                            <li class="nav-item dropdown mega-menu">
+                                <a class="nav-link active dropdown-toggle" href="#" role="button"
+                                    aria-haspopup="true" aria-expanded="false">
+                                    Services
+                                </a>
+                                <div class="dropdown-menu mega-menu-panel">
+                                    <div class="mega-menu-column">
+                                        <h2>Marketing</h2>
+                                        <a href="#"><span>SEO</span><small>Improve organic visibility</small></a>
+                                        <a href="#"><span>Local Search</span><small>Grow your local audience</small></a>
+                                        <a href="#"><span>Social Media</span><small>Build engagement and reach</small></a>
+                                    </div>
+                                    <div class="mega-menu-column">
+                                        <h2>Creative</h2>
+                                        <a href="#"><span>Content</span><small>Create high-impact campaigns</small></a>
+                                        <a href="#"><span>Web Design</span><small>Deliver memorable experiences</small></a>
+                                        <a href="#"><span>Branding</span><small>Make your brand stand out</small></a>
+                                    </div>
+                                    <div class="mega-menu-column">
+                                        <h2>Growth</h2>
+                                        <a href="#"><span>Pay Per Click</span><small>Generate measurable leads</small></a>
+                                        <a href="#"><span>Email Marketing</span><small>Convert and retain customers</small></a>
+                                        <a href="#"><span>Analytics</span><small>Turn data into decisions</small></a>
+                                    </div>
+                                </div>
                             </li>
                             <li class="nav-item"><a class="nav-link" href="#">Who we are</a></li>
                             <li class="nav-item"><a class="nav-link" href="#">Contat</a></li>
@@ -1457,6 +1481,54 @@
 
         draw();
         addEventListener('resize', draw);
+    </script>
+    <script>
+        const megaMenu = document.querySelector('.mega-menu');
+        const megaMenuToggle = megaMenu?.querySelector('.dropdown-toggle');
+        const megaMenuPanel = megaMenu?.querySelector('.mega-menu-panel');
+        const desktopMenu = window.matchMedia('(min-width: 769px)');
+        let megaMenuCloseTimer;
+
+        function setMegaMenu(open) {
+            if (!megaMenu || !megaMenuToggle || !megaMenuPanel) return;
+
+            megaMenuPanel.classList.toggle('show', open);
+            megaMenu.classList.toggle('show', open);
+            megaMenuToggle.setAttribute('aria-expanded', String(open));
+        }
+
+        if (megaMenu && megaMenuToggle && megaMenuPanel) {
+            megaMenuToggle.addEventListener('click', event => {
+                if (desktopMenu.matches) {
+                    event.preventDefault();
+                    return;
+                }
+
+                event.preventDefault();
+                setMegaMenu(!megaMenuPanel.classList.contains('show'));
+            });
+
+            megaMenu.addEventListener('mouseenter', () => {
+                clearTimeout(megaMenuCloseTimer);
+                if (desktopMenu.matches) setMegaMenu(true);
+            });
+
+            megaMenu.addEventListener('mouseleave', () => {
+                if (desktopMenu.matches) {
+                    megaMenuCloseTimer = setTimeout(() => setMegaMenu(false), 120);
+                }
+            });
+
+            document.addEventListener('click', event => {
+                if (!megaMenu.contains(event.target) && !desktopMenu.matches) {
+                    setMegaMenu(false);
+                }
+            });
+
+            document.addEventListener('keydown', event => {
+                if (event.key === 'Escape') setMegaMenu(false);
+            });
+        }
     </script>
 </body>
 
